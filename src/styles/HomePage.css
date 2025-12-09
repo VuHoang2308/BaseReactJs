@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* Root container */
+.homepage-fashion-full {
+  @apply w-full bg-white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Banner */
+.banner {
+  @apply relative w-full h-[60vh] bg-cover bg-center;
+}
+
+.banner-overlay {
+  @apply absolute inset-0 bg-black flex flex-col justify-center items-center text-white text-center px-6;
+}
+
+.banner-title {
+  @apply text-4xl md:text-5xl font-bold;
+}
+
+.banner-subtitle {
+  @apply mt-3 text-lg;
+}
+
+.banner-button {
+  @apply mt-6 font-semibold text-black bg-white;
+}
+
+/* Collections Section */
+.collections-section {
+  @apply py-14 w-full;
+}
+
+.collections-container {
+  @apply max-w-7xl mx-auto px-4;
+}
+
+.collections-title {
+  @apply text-3xl font-bold mb-8;
+}
+
+.collection-card {
+  @apply relative h-64 rounded-lg overflow-hidden shadow hover:scale-[1.02] transition-transform duration-300;
+}
+
+.collection-card img {
+  @apply h-full w-full object-cover;
+}
+
+.collection-button {
+  @apply absolute bottom-4 left-4;
+}
+
+/* New Arrivals Section */
+.new-arrivals {
+  @apply py-10 w-full bg-gray-50;
+}
+
+.new-arrivals-container {
+  @apply max-w-7xl mx-auto px-4;
+}
+
+.new-arrivals-title {
+  @apply text-3xl font-bold mb-8;
+}
+
+.product-card {
+  @apply shadow-sm;
+}
+
+.product-name {
+  @apply font-semibold text-lg;
+}
+
+.product-price {
+  @apply text-pink-600 font-bold mt-2;
+}
+
+.product-button {
+  @apply mt-4 w-full;
+}
+
+/* Footer */
+.footer {
+  @apply bg-gray-100 py-6 mt-10 text-center text-gray-600 w-full;
+}
+
+/* Responsive & Animations (nếu cần) */
+@media (min-width: 768px) {
+  .banner-title {
+    @apply text-5xl;
+  }
+}
+
+@keyframes hover-scale {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.02);
+  }
+}
+
+.collection-card:hover {
+  animation: hover-scale 0.3s forwards;
+}

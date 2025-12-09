@@ -2,7 +2,7 @@ import { useState } from 'react'
 import {Form} from "antd";
 import {CommonInput} from "../components/common/CommonInput";
 import {BaseForm} from "../components/common/CommonForm";
-import {CommonPassword} from "../components/common/CommonPassword";
+// import {CommonPassword} from "../components/common/CommonPassword";
 
 interface UserFormValues {
     name: string
@@ -56,8 +56,8 @@ function Login (){
                     />
 
                     <CommonInput name="name" label="Name" required placeholder="Enter your name" />
-                    <CommonPassword name="password" label="Password" required />
-                    <CommonPassword name="confirmPassword" label="Confirm Password" required />
+                    {/*<CommonPassword name="password" label="Password" required />*/}
+                    {/*<CommonPassword name="confirmPassword" label="Confirm Password" required />*/}
 
                 </BaseForm>
             </div>

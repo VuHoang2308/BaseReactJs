@@ -12,4 +12,5 @@ export interface BaseFormProps<T = any> {
     showReset?: boolean
     loading?: boolean
     form?: FormInstance
+    formLayout?: "horizontal" | "vertical" | "inline"
 }

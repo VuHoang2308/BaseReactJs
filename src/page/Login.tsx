@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import {Form} from "antd";
+import {useNavigate} from "react-router-dom";
 import {CommonInput} from "../components/common/CommonInput";
 import {BaseForm} from "../components/common/CommonForm";
 import {CommonButton} from "../components/common/CommonButton";
@@ -19,6 +20,7 @@ interface UserFormValues {
 function Login (){
     const [form] = Form.useForm()
     const [loading, setLoading] = useState(false)
+    const navigate = useNavigate();
     const initialValues: Partial<UserFormValues> = {
         role: "user",
         newsletter: true,
@@ -30,8 +32,9 @@ function Login (){
 
         // Simulate API call
         setTimeout(() => {
-            setLoading(false)
-            alert("Form submitted successfully! Check console for values.")
+            setLoading(false);
+            alert("Form submitted successfully! Check console for values.");
+            navigate("/");
         }, 1000)
     }
     return (

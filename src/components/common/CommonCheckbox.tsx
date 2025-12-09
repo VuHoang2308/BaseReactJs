@@ -10,7 +10,7 @@ type Options = {
 };
 
 // ✅ Định nghĩa Props cho Component Checkbox
-interface BaseCheckboxProps extends Omit<CheckboxProps, "name"> {
+interface BaseCheckboxProps extends Omit<CheckboxProps, "name" | "onChange"> {
     name: string;  // Tên field trong form
     label?: string;  // Nhãn hiển thị trên form
     required?: boolean;  // Nếu true, checkbox là bắt buộc
